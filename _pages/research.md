@@ -9,12 +9,22 @@ author_profile: true
 
 **We measure the mechanical properties of molecular semiconductors on the nanoscale**  
 
-Why does this matter? The materials behind flexible displays, wearable sensors, and printed solar cells are soft, disordered, and only nanometres thick — and how stiff or pliable they are at that scale governs how well they work and how long they last. By measuring mechanics on the molecular level, we connect a material's physical structure to the way it carries charge and heat, which helps in designing better devices.
+Why does this matter?  
+Organic semiconductors are the materials behind flexible displays, wearable sensors and printed solar cells. Silicon's atoms are locked together by covalent bonds. Organic semiconductors are instead built from molecules or polymer chains held together by weak van der Waals forces. This makes them at least ten times softer than silicon, and often far softer. At room temperature their molecules are constantly twisting, sliding and vibrating against their neighbours.
+
+That motion matters well beyond flexibility. A charge moves through these materials by passing between neighbouring molecules, and how easily it does so depends on how the molecules sit relative to one another. In a soft lattice, thermal motion keeps disturbing that arrangement. This dynamic disorder is now recognised as one of the main limits on charge mobility in the best molecular semiconductors. The same lattice vibrations carry heat, at speeds set largely by the material's stiffness. Mechanics also decides how long a device lasts: whether a film cracks, delaminates or degrades as it is bent or operated.
+
+These films are also far from uniform. Ordered and disordered regions, some only a few nanometres across, sit side by side, and bulk mechanical tests average over all of them. We map stiffness at the scale of those regions, and in crystals down to the molecular level. This lets us ask which structural features control how a material carries charge and heat, and we aim to turn the answers into design rules for better materials and devices.
 
 **Techniques**  
-We implement cutting-edge force mapping using atomic force microscopes, based on multifrequency intermodulation, higher eigenmodes, and quasi-static nanoindentation. We have visualised high-contrast elasticity at the scale of a few nanometres [*Nature Communications* 13, 3076 (2022)], resolved the elastic contribution of individual molecules within a molecular lattice [*Nature Communications* 17, 1621 (2026)], and used spatially-resolved nanomechanics to link domain connectivity with charge transport in polymers [*Science Advances* (2026) - provisionally accepted].  
 
-Our current projects track nanoscale elastic phenomena across cooperative phase transitions in crystals, at the limits of charge conduction, and within prototype microfabricated devices.  
+We map mechanical properties with atomic force microscopes. We combine quasi-static force mapping with dynamic modes based on higher cantilever eigenmodes and multifrequency intermodulation. With these methods we have:
+
+* mapped elasticity with high contrast at the scale of a few nanometres in a conjugated polymer [Nature Communications 13, 3076 (2022)]
+* measured how much the molecules' own chemical structure, as distinct from the interactions between them, contributes to the stiffness of molecular semiconductor films [Nature Communications 17, 1621 (2026)]
+* shown that charge transport in a semiconducting polymer follows the connectivity of its stiff, ordered domains more closely than their overall fraction [Science Advances (2026), provisionally accepted] 
+
+Our current projects measure how elasticity changes as crystals pass through cooperative phase transitions in which molecules rearrange collectively, how elasticity relates to charge transport in some of the highest-mobility molecular semiconductors known, and how elasticity behaves inside prototype microfabricated devices where our longer-term aim is to change it on demand.  
 
 **Stiffness of a macroscale surface is judged by prodding it with a stick**  
 **Similar point-by-point measurement principles are applied at the nanoscale**
