@@ -22,7 +22,7 @@ We map mechanical properties with atomic force microscopes. We combine quasi-sta
 
 * mapped elasticity with high contrast at the scale of a few nanometres in a conjugated polymer [Nature Communications 13, 3076 (2022)]
 * measured how much the molecules' own chemical structure, as distinct from the interactions between them, contributes to the stiffness of molecular semiconductor films [Nature Communications 17, 1621 (2026)]
-* shown that charge transport in a semiconducting polymer follows the connectivity of its stiff, ordered domains more closely than their overall fraction [Science Advances (2026), provisionally accepted] 
+* shown that charge transport in a semiconducting polymer follows the connectivity of its stiff, ordered domains more closely than their overall fraction [Science Advances (2026), in press] 
 
 Our current projects measure how elasticity changes as crystals pass through cooperative phase transitions in which molecules rearrange collectively, how elasticity relates to charge transport in some of the highest-mobility molecular semiconductors known, and how elasticity behaves inside prototype microfabricated devices where our longer-term aim is to change it on demand.  
 
